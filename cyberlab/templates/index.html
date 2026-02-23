@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Cyber Defense Simulator</title>
+<style>
+body {
+background-color: black;
+color: lime;
+font-family: monospace;
+}
+</style>
+</head>
+
+<body>
+
+<h1>🛡 Cyber Defense Simulator</h1>
+
+<p>Threat Level: {{risk}}%</p>
+
+<form method="POST">
+<input type="text" name="input" placeholder="Enter Payload">
+<button type="submit">Attack</button>
+</form>
+
+<h3>{{message}}</h3>
+
+<h2>Attack Logs:</h2>
+{% for log in logs %}
+<p>{{log}}</p>
+{% endfor %}
+
+</body>
+</html>
